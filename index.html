@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎂 Happy Birthday paurnima</title>
+  <link rel="icon" type="image/png" href="./images/ChatGPT Image Sep 3, 2025, 10_53_26 PM.png">
+  <link href="https://fonts.googleapis.com/css2?family=Zeyada&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-size: 1000px;
+      background-image: url("https://www.psdgraphics.com/wp-content/uploads/2022/01/white-math-paper-texture.jpg");
+      background-position: center center;
+      overflow: hidden;
+      margin: 0;
+    }
+
+    .background-title {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'Zeyada', cursive;
+      font-size: 120px;
+      color: rgba(0, 0, 120, 0.6);
+      text-align: center;
+      user-select: none;
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .background-message {
+      position: absolute;
+      top: 62%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'Zeyada', cursive;
+      font-size: 50px;
+      color: rgba(120, 0, 100, 0.6);
+      text-align: center;
+      user-select: none;
+      max-width: 90%;
+      line-height: 1.4;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+
+    /* Extra background paragraphs */
+    .background-paragraph {
+      position: absolute;
+      font-family: 'Zeyada', cursive;
+      font-size: 50px;
+      color: rgba(0, 0, 120, 0.25);
+      text-align: center;
+      user-select: none;
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Cake background */
+    .background-cake {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 0;
+      opacity: 0.4;
+      pointer-events: none;
+    }
+
+    .background-cake img {
+      width: 400px;
+      height: auto;
+    }
+
+    /* Paper notes */
+    .paper {
+      background-image: url("https://i0.wp.com/textures.world/wp-content/uploads/2018/10/2-Millimeter-Paper-Background-copy.jpg?ssl=1");
+      background-size: cover;
+      padding: 15px 30px;
+      transform: rotateZ(-5deg);
+      box-shadow: 1px 10px 15px rgba(0,0,0,0.5);
+      position: absolute;
+      min-width: 200px;
+      max-width: 220px;
+      border-radius: 12px;
+      opacity: 0;
+      z-index: 10;
+      cursor: grab;
+    }
+
+    .paper.image {
+      padding: 10px;
+    }
+
+    /* Photo frame style */
+    .photo-frame {
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      padding: 10px;
+      background-color: transparent;
+      border-radius: 12px;
+      height: auto; 
+      position: absolute;
+      min-width: 180px;
+      max-width: 300px;
+      opacity: 0;
+      cursor: grab;
+      transform: rotateZ(-3deg);
+      z-index: 10;
+    }
+
+    /* Pin */
+    .pin {
+      position: absolute;
+      top: -20px; 
+      left: 50%;
+      transform: translateX(-50%);
+      width: 50px;
+      height: 50px;
+      background-size: contain;
+      background-position: center;
+      z-index: 20;
+    }
+
+    /* Images */
+    .paper img,
+    .photo-frame img {
+      display: block;
+      max-height: 250px;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      margin: 0 auto;
+    }
+
+    p {
+      font-family: 'Zeyada', cursive;
+      font-size: 32px;
+      color: rgb(0,0,100);
+      opacity: 0.9;
+      text-align: center;
+      user-select: none;
+    }
+
+    /* Top-left card */
+    .top-left-card {
+      top: 5px !important;
+      left: 5px !important;
+      transform: rotateZ(-30deg);
+      opacity: 1 !important;
+    }
+
+    /* Phone view */
+    @media (max-width: 600px) {
+      body {
+        display: block;
+        height: auto;
+        min-height: 100vh;
+        padding: 20px;
+        overflow-y: auto;
+      }
+
+      .background-title {
+        font-size: 60px;
+        top: 5%;
+        position: relative;
+        transform: none;
+        margin-bottom: 20px;
+        text-align: center;
+      }           
+
+      .background-cake {
+        display: none;
+      }
+
+      .paper, .photo-frame {
+        position: relative;
+        margin: 20px auto;
+        min-width: 260px;
+        max-width: 1020px;
+        opacity: 1 !important;
+        left: auto !important;
+        top: auto !important;
+        transform: none !important;
+      }
+
+      .paper img,
+      .photo-frame img {
+        max-height: 220px;
+      }
+
+      p {
+        font-size: 24px;
+      }
+
+      .pin {
+        width: 70px;
+        height: 100px;
+      }
+    }
+    @media (min-width: 1024px) { /* adjust width as needed */
+  .background-title {
+    top: 40%; /* move title a bit higher */
+    
+  }
+.background-cake{
+  top: 40%;
+}
+  .background-message {
+    top: 70%; /* increase gap by moving message lower */
+    
+  }
+}
+  </style>
+</head>
+<body>
+
+  <div class="background-title"> Happy Birthday </div>
+
+  <div class="background-message">
+    You’re beautiful inside and out,<br>
+    and you make my life so much happier 💖.
+  </div>
+
+  <!-- Background paragraphs -->
+  <div class="background-paragraph" style="top: 20%; left: 15%; transform: rotate(-15deg);">
+    Lots of Love 💖
+  </div>
+  <div class="background-paragraph" style="bottom: 15%; right: 20%; transform: rotate(12deg);">
+    Wishing You Joy 🎉
+  </div>
+  <div class="background-paragraph" style="top: 70%; left: 10%; transform: rotate(-8deg);">
+    Stay Happy Always 😊
+  </div>
+
+  <div class="background-cake">
+    <img src="./images/download12.jfif" alt="Cake" />
+  </div>
+
+  <!-- Top-left Paper -->
+  <div class="paper top-left-card">
+    <div class="pin" style="background-image:url('images/pin5.png')"></div>
+    <p>Drag & drop me! </p>
+  </div>
+
+  <!-- Other Papers -->
+  <div class="paper image">
+    <div class="pin" style="background-image:url('images/Savage_Cat_Sticker-removebg-preview.png'); top: -40px; height: 100px; width: 110px;"></div>
+    <p>Wishing you</p>
+    <p>Smiles & Surprises 🥳</p>
+    <img src="./images/11.jpeg" />
+  </div>
+
+  <div class="paper image">
+    <div class="pin" style="background-image:url('images/1243.png'); width: 80px; height: 80px;"></div>
+    <p>You deserve all</p>
+    <p>The happiness ✨</p>
+    <img src="./images/14.jpeg" />
+  </div>
+
+  <!-- Photo frames -->
+  <div class="photo-frame">
+    <div class="pin" style="background-image:url('images/downloads.jfif'); top: -25px; width: 70px; height: 70px;"></div>
+    <img src="./images/12.png"  style="filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.8));" />
+  </div>
+
+  <div class="photo-frame">
+    <div class="pin" style="background-image:url('images/downloads1.jfif'); top: -25px; width: 80px; height: 80px;"></div>
+    <img src="./images/12.jpeg" style="filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.8));"/>
+  </div>
+
+  <div class="photo-frame">
+    <div class="pin" style="background-image:url('images/2233.jfif'); top: -5px; width: 60px; height: 60px;"></div>
+    <img src="./images/15.jpeg" style="filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.8));"/>
+  </div>
+
+  <!-- More paper notes -->
+  <div class="paper">
+    <div class="pin" style="background-image:url('images/ChatGPT_Image_Sep_1__2025__10_59_37_PM-removebg-preview.png');height: 110px; width: 80px;"></div>
+    <p>May your day be</p>
+    <p>as amazing as you 💖</p>
+  </div>
+
+  <div class="paper">
+    <div class="pin" style="background-image:url('images/Cute_Bee_Sticker_Pack-removebg-preview.png'); height: 90px; width: 100px;"></div>
+    <p>Lots of love</p>
+    <p>On your day ❤️</p>
+  </div>
+
+  <div class="paper">
+    <div class="pin" style="background-image:url('images/pokkiedon.png');height: 80px; width: 70px;"></div>
+    <p>Happy Birthday</p>
+    <p>paurnima</p>
+  </div>
+
+  <div class="paper image">
+    <div class="pin" style="background-image:url('images/Крутой__1_-removebg-preview.png');height: 110px; width: 100px; top: -50px;"></div>
+    <p>this by me aditya </p> 
+    <img src="./images/sticker1-removebg-preview.png" style="height: 90px; width: 100px;"/>
+  </div>
+
+<script>
+  // Animate background title
+  gsap.from(".background-title", {
+    scale: 0.5,
+    opacity: 0,
+    duration: 1.5,
+    ease: "elastic.out(1, 0.5)"
+  });
+
+  gsap.from(".background-message", {
+    y: 80,
+    opacity: 0,
+    duration: 2,
+    ease: "back.out(1.7)",
+    delay: 1
+  });
+
+  // Animate background paragraphs
+  gsap.from(".background-paragraph", {
+    opacity: 0,
+    y: 50,
+    duration: 1.5,
+    stagger: 0.3,
+    ease: "back.out(1.7)",
+    delay: 0.5
+  });
+
+  // Floating effect
+  gsap.to(".background-paragraph", {
+    y: "+=15",
+    repeat: -1,
+    yoyo: true,
+    duration: 3,
+    ease: "sine.inOut"
+  });
+
+  // Animate cake
+  gsap.from(".background-cake", {
+    scale: 0.5,
+    opacity: 0,
+    duration: 1.5,
+    ease: "elastic.out(1, 0.5)"
+  });
+
+  // Animate papers and photo-frame
+  gsap.to(".paper:not(.top-left-card), .photo-frame", {
+    opacity: 1,
+    y: (i) => i * 40,
+    x: (i) => (i % 2 === 0 ? -145 : 145),
+    rotation: (i) => (i % 2 === 0 ? -8 : 8),
+    stagger: 0.4,
+    duration: 1.2,
+    ease: "back.out(1.7)",
+    delay: 1
+  });
+
+  // Drag functionality
+  const papers = document.querySelectorAll(".paper, .photo-frame");
+  let highestZ = 10;
+
+  papers.forEach(paper => {
+    const pin = paper.querySelector(".pin");
+    const positions = ["10%", "50%", "85%"];
+    pin.style.left = positions[Math.floor(Math.random() * positions.length)];
+
+    let offsetX, offsetY, isDragging = false;
+
+    const startDrag = (x, y) => {
+      isDragging = true;
+      offsetX = x - paper.offsetLeft;
+      offsetY = y - paper.offsetTop;
+      paper.style.zIndex = highestZ++;
+      paper.style.cursor = "grabbing";
+    }
+
+    const drag = (x, y) => {
+      if (!isDragging) return;
+
+      if (window.innerWidth > 600) {
+        paper.style.left = (x - offsetX) + "px";
+        paper.style.top = (y - offsetY) + "px";
+      } else {
+        const maxX = window.innerWidth - paper.offsetWidth;
+        const maxY = window.innerHeight - paper.offsetHeight;
+        let newX = Math.min(Math.max(x - offsetX, 0), maxX);
+        let newY = Math.min(Math.max(y - offsetY, 0), maxY);
+        paper.style.left = newX + "px";
+        paper.style.top = newY + "px";
+      }
+    }
+
+    const endDrag = () => {
+      isDragging = false;
+      paper.style.cursor = "grab";
+    }
+
+    paper.addEventListener("mousedown", e => startDrag(e.clientX, e.clientY));
+    document.addEventListener("mousemove", e => drag(e.clientX, e.clientY));
+    document.addEventListener("mouseup", endDrag);
+
+    paper.addEventListener("touchstart", e => startDrag(e.touches[0].clientX, e.touches[0].clientY));
+    document.addEventListener("touchmove", e => drag(e.touches[0].clientX, e.touches[0].clientY));
+    document.addEventListener("touchend", endDrag);
+  });
+</script>
+
+</body>
+</html>
